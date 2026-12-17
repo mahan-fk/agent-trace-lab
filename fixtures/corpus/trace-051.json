@@ -1,0 +1,216 @@
+[
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000010",
+    "parentSpanId": "000000005000000b",
+    "name": "memory.store",
+    "kind": "internal",
+    "startTime": 1736827201766,
+    "endTime": 1736827202066,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000a",
+    "parentSpanId": "0000000050000001",
+    "name": "agent.plan",
+    "kind": "internal",
+    "startTime": 1736827203286,
+    "endTime": 1736827203853,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000004",
+    "parentSpanId": "0000000050000002",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736827200822,
+    "endTime": 1736827200983,
+    "status": "cancelled",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000007",
+    "parentSpanId": "0000000050000006",
+    "name": "tool.search",
+    "kind": "client",
+    "startTime": 1736827202577,
+    "endTime": 1736827203239,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000003",
+    "parentSpanId": "0000000050000002",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736827200678,
+    "endTime": 1736827200785,
+    "status": "cancelled",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000009",
+    "parentSpanId": "0000000050000005",
+    "name": "guard.check",
+    "kind": "internal",
+    "startTime": 1736827201216,
+    "endTime": 1736827201486,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000006",
+    "parentSpanId": "0000000050000001",
+    "name": "agent.plan",
+    "kind": "internal",
+    "startTime": 1736827202471,
+    "endTime": 1736827203239,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000001",
+    "parentSpanId": null,
+    "name": "agent.run",
+    "kind": "internal",
+    "startTime": 1736827200000,
+    "endTime": 1736827203853,
+    "status": "error",
+    "attributes": {
+      "agent.mode": "auto"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000b",
+    "parentSpanId": "0000000050000005",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736827201494,
+    "endTime": 1736827202066,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000d",
+    "parentSpanId": "000000005000000a",
+    "name": "guard.check",
+    "kind": "internal",
+    "startTime": 1736827203588,
+    "endTime": 1736827203853,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000f",
+    "parentSpanId": "0000000050000005",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1736827202085,
+    "endTime": 1736827202427,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000e",
+    "parentSpanId": "0000000050000007",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736827202884,
+    "endTime": 1736827203239,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000008",
+    "parentSpanId": "0000000050000007",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736827202740,
+    "endTime": 1736827202866,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000005",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736827201039,
+    "endTime": 1736827202427,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "000000005000000c",
+    "parentSpanId": "000000005000000a",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1736827203430,
+    "endTime": 1736827203554,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "4fbe4eb39da0fb66142cf1b6a42d496d",
+    "spanId": "0000000050000002",
+    "parentSpanId": "0000000050000001",
+    "name": "model.chat",
+    "kind": "client",
+    "startTime": 1736827200324,
+    "endTime": 1736827200983,
+    "status": "error",
+    "attributes": {
+      "model.name": "sim-7b"
+    },
+    "events": []
+  }
+]

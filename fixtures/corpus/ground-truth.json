@@ -1,0 +1,1066 @@
+{
+  "seed": 20261216,
+  "traces": [
+    {
+      "file": "trace-001.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-002.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-003.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-004.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-005.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-006.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-007.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-008.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-009.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-010.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-011.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-012.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-013.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-014.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-015.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-016.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-017.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-018.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-019.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-020.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-021.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-022.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-023.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-024.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-025.json",
+      "category": "clean",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-026.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000008"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-027.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000010"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-028.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000005"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-029.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000a"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-030.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000d"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-031.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000005"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-032.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000e"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-033.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000016"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-034.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000d"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-035.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000006"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-036.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000008"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-037.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000009"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-038.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000015"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-039.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000006"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-040.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000010"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-041.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000c"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-042.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000006"
+      ],
+      "propagatedCount": 3,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-043.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000013"
+      ],
+      "propagatedCount": 4,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-044.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "0000000050000008"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-045.json",
+      "category": "tool-failure",
+      "originSpanIds": [
+        "000000005000000d"
+      ],
+      "propagatedCount": 5,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-046.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 2,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-047.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 4,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-048.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 4,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-049.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-050.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-051.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 2,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-052.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 4,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-053.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-054.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-055.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 2,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-056.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-057.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-058.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-059.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 4,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-060.json",
+      "category": "model-error",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 3,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-061.json",
+      "category": "retry-storm",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-062.json",
+      "category": "retry-storm",
+      "originSpanIds": [
+        "0000000050000003",
+        "0000000050000004"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-063.json",
+      "category": "retry-storm",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-064.json",
+      "category": "retry-storm",
+      "originSpanIds": [
+        "0000000050000003",
+        "0000000050000004"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-065.json",
+      "category": "retry-storm",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-066.json",
+      "category": "retry-storm",
+      "originSpanIds": [
+        "0000000050000003",
+        "0000000050000004"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-067.json",
+      "category": "retry-storm",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-068.json",
+      "category": "retry-storm",
+      "originSpanIds": [
+        "0000000050000003",
+        "0000000050000004",
+        "0000000050000005"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-069.json",
+      "category": "retry-storm",
+      "originSpanIds": [],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-070.json",
+      "category": "retry-storm",
+      "originSpanIds": [
+        "0000000050000003",
+        "0000000050000004",
+        "0000000050000005",
+        "0000000050000006",
+        "0000000050000007"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-071.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000009"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-072.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000005",
+        "0000000050000007"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 2,
+      "openCount": 0
+    },
+    {
+      "file": "trace-073.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000008"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-074.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000004"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-075.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000006",
+        "000000005000000b"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 2,
+      "openCount": 0
+    },
+    {
+      "file": "trace-076.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000009"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-077.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000006"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-078.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "000000005000000a"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-079.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "0000000050000007"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-080.json",
+      "category": "orphan-error",
+      "originSpanIds": [
+        "000000005000000b"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 1,
+      "openCount": 0
+    },
+    {
+      "file": "trace-081.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000009"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 2
+    },
+    {
+      "file": "trace-082.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000004"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 3
+    },
+    {
+      "file": "trace-083.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000002"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 3
+    },
+    {
+      "file": "trace-084.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000009"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 3
+    },
+    {
+      "file": "trace-085.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000015"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 2
+    },
+    {
+      "file": "trace-086.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "000000005000000c"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 2
+    },
+    {
+      "file": "trace-087.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000015"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 3
+    },
+    {
+      "file": "trace-088.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000004"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 2
+    },
+    {
+      "file": "trace-089.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "0000000050000005"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 2
+    },
+    {
+      "file": "trace-090.json",
+      "category": "partial-open",
+      "originSpanIds": [
+        "000000005000001e"
+      ],
+      "propagatedCount": 0,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 3
+    },
+    {
+      "file": "trace-091.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000002",
+        "0000000050000007"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-092.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000006",
+        "0000000050000009"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-093.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000002",
+        "0000000050000005"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-094.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000005",
+        "0000000050000011"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-095.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000006",
+        "000000005000000b"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-096.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000002",
+        "0000000050000007"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-097.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000006",
+        "000000005000001a"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-098.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000005",
+        "0000000050000016"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-099.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000007",
+        "0000000050000014"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    },
+    {
+      "file": "trace-100.json",
+      "category": "multi-branch",
+      "originSpanIds": [
+        "0000000050000005",
+        "000000005000000e"
+      ],
+      "propagatedCount": 1,
+      "cancelledCount": 0,
+      "orphanCount": 0,
+      "openCount": 0
+    }
+  ]
+}

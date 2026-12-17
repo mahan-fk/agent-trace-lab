@@ -1,0 +1,112 @@
+[
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000006",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736978401606,
+    "endTime": 1736978402119,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000005",
+    "parentSpanId": "ffffffffffffffff",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736978401326,
+    "endTime": 1736978401527,
+    "status": "error",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000007",
+    "parentSpanId": "ffffffffffffffff",
+    "name": "guard.check",
+    "kind": "internal",
+    "startTime": 1736978400710,
+    "endTime": 1736978400820,
+    "status": "error",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000002",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736978400337,
+    "endTime": 1736978400820,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000001",
+    "parentSpanId": null,
+    "name": "agent.run",
+    "kind": "internal",
+    "startTime": 1736978400000,
+    "endTime": 1736978402119,
+    "status": "ok",
+    "attributes": {
+      "agent.mode": "auto"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000004",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.search",
+    "kind": "client",
+    "startTime": 1736978401199,
+    "endTime": 1736978401527,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000008",
+    "parentSpanId": "0000000050000006",
+    "name": "tool.search",
+    "kind": "client",
+    "startTime": 1736978401826,
+    "endTime": 1736978402119,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "137ab0ceca16af1a4f2f9e002f123e21",
+    "spanId": "0000000050000003",
+    "parentSpanId": "0000000050000001",
+    "name": "model.chat",
+    "kind": "client",
+    "startTime": 1736978400885,
+    "endTime": 1736978402119,
+    "status": "ok",
+    "attributes": {
+      "model.name": "sim-7b"
+    },
+    "events": []
+  }
+]

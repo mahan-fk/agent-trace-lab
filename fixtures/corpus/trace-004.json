@@ -1,0 +1,180 @@
+[
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000007",
+    "parentSpanId": "0000000050000004",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736488802181,
+    "endTime": 1736488802463,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000003",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.search",
+    "kind": "client",
+    "startTime": 1736488801504,
+    "endTime": 1736488803581,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "000000005000000b",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1736488803068,
+    "endTime": 1736488803256,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "000000005000000c",
+    "parentSpanId": "0000000050000002",
+    "name": "memory.store",
+    "kind": "internal",
+    "startTime": 1736488801137,
+    "endTime": 1736488801425,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000004",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736488801897,
+    "endTime": 1736488802463,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000008",
+    "parentSpanId": "0000000050000005",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736488801008,
+    "endTime": 1736488801057,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "000000005000000d",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736488803270,
+    "endTime": 1736488803581,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000005",
+    "parentSpanId": "0000000050000002",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1736488800687,
+    "endTime": 1736488801057,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000002",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1736488800399,
+    "endTime": 1736488801425,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "000000005000000a",
+    "parentSpanId": "0000000050000009",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1736488802897,
+    "endTime": 1736488803000,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000001",
+    "parentSpanId": null,
+    "name": "agent.run",
+    "kind": "internal",
+    "startTime": 1736488800000,
+    "endTime": 1736488804001,
+    "status": "ok",
+    "attributes": {
+      "agent.mode": "auto"
+    },
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000006",
+    "parentSpanId": "0000000050000001",
+    "name": "memory.load",
+    "kind": "internal",
+    "startTime": 1736488803646,
+    "endTime": 1736488804001,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "dd1fbb726f67ab8f20610bc5870156d3",
+    "spanId": "0000000050000009",
+    "parentSpanId": "0000000050000003",
+    "name": "tool.write",
+    "kind": "client",
+    "startTime": 1736488802511,
+    "endTime": 1736488803000,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  }
+]

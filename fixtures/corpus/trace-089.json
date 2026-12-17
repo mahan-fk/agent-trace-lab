@@ -1,0 +1,110 @@
+[
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000002",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1737100800287,
+    "endTime": null,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000004",
+    "parentSpanId": "0000000050000002",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1737100800424,
+    "endTime": 1737100801165,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000005",
+    "parentSpanId": "0000000050000004",
+    "name": "memory.store",
+    "kind": "internal",
+    "startTime": 1737100800785,
+    "endTime": null,
+    "status": "error",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000007",
+    "parentSpanId": "0000000050000006",
+    "name": "tool.transform",
+    "kind": "client",
+    "startTime": 1737100801770,
+    "endTime": 1737100802159,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000001",
+    "parentSpanId": null,
+    "name": "agent.run",
+    "kind": "internal",
+    "startTime": 1737100800000,
+    "endTime": 1737100802303,
+    "status": "ok",
+    "attributes": {
+      "agent.mode": "auto"
+    },
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000006",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1737100801354,
+    "endTime": 1737100802159,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000008",
+    "parentSpanId": "0000000050000001",
+    "name": "agent.plan",
+    "kind": "internal",
+    "startTime": 1737100802190,
+    "endTime": 1737100802303,
+    "status": "ok",
+    "attributes": {},
+    "events": []
+  },
+  {
+    "traceId": "45ad5d1d1325dfa70b60e48507f90956",
+    "spanId": "0000000050000003",
+    "parentSpanId": "0000000050000001",
+    "name": "tool.fetch",
+    "kind": "client",
+    "startTime": 1737100801238,
+    "endTime": 1737100801320,
+    "status": "ok",
+    "attributes": {
+      "tool.kind": "http"
+    },
+    "events": []
+  }
+]
