@@ -2,26 +2,26 @@
   "operations": [
     {
       "name": "io",
-      "medianMs": 2.884,
-      "p95Ms": 4.196,
+      "medianMs": 2.927,
+      "p95Ms": 4.645,
       "runs": 30
     },
     {
       "name": "reconstruct",
-      "medianMs": 1.216,
-      "p95Ms": 2.344,
+      "medianMs": 1.119,
+      "p95Ms": 2.247,
       "runs": 30
     },
     {
       "name": "attribute",
-      "medianMs": 0.839,
-      "p95Ms": 1.146,
+      "medianMs": 0.829,
+      "p95Ms": 1.227,
       "runs": 30
     },
     {
       "name": "criticalPath",
-      "medianMs": 0.938,
-      "p95Ms": 1.354,
+      "medianMs": 0.953,
+      "p95Ms": 1.402,
       "runs": 30
     }
   ],
