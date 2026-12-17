@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-label="agent-trace-lab failure forensics chart">
+<title>agent-trace-lab failure forensics chart</title>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="start">agent-trace-lab forensics: trace-047.json (model-error)</text>
+<text x="14" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">24 spans | origins 1 | propagated 1 | cancelled 4 | critical path 1613ms | retry amplification 0.00x</text>
+<rect x="10" y="36" width="460" height="470" fill="none" stroke="#d0d7de"/>
+<rect x="485" y="36" width="265" height="470" fill="none" stroke="#d0d7de"/>
+<text x="14" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold" fill="#59636e" text-anchor="start">trace waterfall (start-time order)</text>
+<line x1="176" y1="52" x2="176" y2="348" stroke="#eaeef2" stroke-width="1"/>
+<text x="176" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="middle">0ms</text>
+<line x1="245" y1="52" x2="245" y2="348" stroke="#eaeef2" stroke-width="1"/>
+<text x="245" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="middle">1372ms</text>
+<line x1="314" y1="52" x2="314" y2="348" stroke="#eaeef2" stroke-width="1"/>
+<text x="314" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="middle">2744ms</text>
+<line x1="383" y1="52" x2="383" y2="348" stroke="#eaeef2" stroke-width="1"/>
+<text x="383" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="middle">4116ms</text>
+<line x1="452" y1="52" x2="452" y2="348" stroke="#eaeef2" stroke-width="1"/>
+<text x="452" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="middle">5488ms</text>
+<text x="14" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1a7f37" text-anchor="start">agent.run</text>
+<rect x="176" y="58" width="276" height="9" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="21" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#cf222e" text-anchor="start">model.chat</text>
+<rect x="191.94241982507288" y="70" width="77.44897959183673" height="9" fill="#cf222e" rx="1"/>
+<text x="28" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1a7f37" text-anchor="start">tool.write</text>
+<rect x="202.4030612244898" y="82" width="19.26166180758018" height="9" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="28" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1a7f37" text-anchor="start">tool.write</text>
+<rect x="222.31851311953352" y="94" width="11.416180758017497" height="9" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="28" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1a7f37" text-anchor="start">tool.search</text>
+<rect x="234.7908163265306" y="106" width="15.892128279883373" height="9" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="28" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1a7f37" text-anchor="start">tool.search</text>
+<rect x="251.43731778425655" y="118" width="17.954081632653057" height="9" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="21" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.write</text>
+<rect x="270.3469387755102" y="130" width="71.46428571428571" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.transform</text>
+<rect x="287.89868804664724" y="142" width="13.377551020408177" height="9" fill="#0969da" rx="1"/>
+<text x="35" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">memory.store</text>
+<rect x="293.5816326530612" y="154" width="7.69460641399418" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">memory.store</text>
+<rect x="302.5838192419825" y="166" width="4.07361516034986" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.fetch</text>
+<rect x="307.91472303206996" y="178" width="24.693148688046676" height="9" fill="#0969da" rx="1"/>
+<text x="35" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.search</text>
+<rect x="324.963556851312" y="190" width="7.644314868804685" height="9" fill="#0969da" rx="1"/>
+<text x="42" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.transform</text>
+<rect x="329.2886297376093" y="202" width="3.3192419825073216" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.write</text>
+<rect x="333.1610787172012" y="214" width="8.650145772594726" height="9" fill="#0969da" rx="1"/>
+<text x="21" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">agent.plan</text>
+<rect x="343.7223032069971" y="226" width="20.669825072886283" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.fetch</text>
+<rect x="358.2062682215743" y="238" width="6.185860058309032" height="9" fill="#0969da" rx="1"/>
+<text x="21" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.search</text>
+<rect x="364.69387755102036" y="250" width="87.30612244897961" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.search</text>
+<rect x="378.6246355685131" y="262" width="54.36516034985422" height="9" fill="#0969da" rx="1"/>
+<text x="35" y="283" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.transform</text>
+<rect x="385.1625364431487" y="274" width="47.82725947521865" height="9" fill="#0969da" rx="1"/>
+<text x="42" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">guard.check</text>
+<rect x="399.34475218658895" y="286" width="3.9227405247813465" height="9" fill="#0969da" rx="1"/>
+<text x="42" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.fetch</text>
+<rect x="405.22886297376095" y="298" width="18.35641399416906" height="9" fill="#0969da" rx="1"/>
+<text x="42" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">memory.store</text>
+<rect x="426.8542274052478" y="310" width="6.135568513119523" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">memory.store</text>
+<rect x="435.00145772594755" y="322" width="4.174198250728807" height="9" fill="#0969da" rx="1"/>
+<text x="28" y="343" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">tool.search</text>
+<rect x="440.935860058309" y="334" width="11.064139941690996" height="9" fill="#0969da" rx="1"/>
+<rect x="16" y="376" width="10" height="10" fill="#cf222e" rx="1"/>
+<text x="32" y="385" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1f2328" text-anchor="start">originating failure</text>
+<rect x="16" y="392" width="10" height="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5" rx="1"/>
+<text x="32" y="401" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1f2328" text-anchor="start">propagated / cancelled blast radius</text>
+<rect x="250" y="376" width="10" height="10" fill="#0969da" rx="1"/>
+<text x="266" y="385" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1f2328" text-anchor="start">ok span</text>
+<rect x="250" y="392" width="10" height="10" fill="#afb8c1" rx="1"/>
+<text x="266" y="401" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#1f2328" text-anchor="start">open span</text>
+<text x="496" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold" fill="#59636e" text-anchor="start">bench medians over corpus</text>
+<text x="496" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">io</text>
+<rect x="496" y="88" width="150" height="12" fill="#8250df" rx="1"/>
+<text x="652" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">2.884 ms</text>
+<text x="496" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 4.196 ms, 30 runs</text>
+<text x="496" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">reconstruct</text>
+<rect x="496" y="132" width="63.245492371705964" height="12" fill="#8250df" rx="1"/>
+<text x="565.245492371706" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">1.216 ms</text>
+<text x="496" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 2.344 ms, 30 runs</text>
+<text x="496" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">attribute</text>
+<rect x="496" y="176" width="43.63730929264909" height="12" fill="#8250df" rx="1"/>
+<text x="545.6373092926491" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">0.839 ms</text>
+<text x="496" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.146 ms, 30 runs</text>
+<text x="496" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">criticalPath</text>
+<rect x="496" y="220" width="48.78640776699029" height="12" fill="#8250df" rx="1"/>
+<text x="550.7864077669902" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">0.938 ms</text>
+<text x="496" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.354 ms, 30 runs</text>
+</svg>
