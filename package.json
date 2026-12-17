@@ -1,0 +1,37 @@
+{
+  "name": "agent-trace-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline forensic analyzer for OTel-compatible JSON agent traces: reconstructs trace graphs, attributes failures to originating spans, and measures retry amplification",
+  "bin": {
+    "agent-trace-lab": "./src/cli/index.ts"
+  },
+  "license": "MIT",
+  "keywords": [
+    "opentelemetry",
+    "tracing",
+    "agents",
+    "forensics",
+    "observability"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "lint": "bunx biome check .",
+    "format": "bunx biome format --write .",
+    "types": "bunx tsc --noEmit",
+    "gate": "bun run scripts/gate.ts",
+    "bench": "bun run bench/bench.ts",
+    "chart": "bun run bench/chart.ts",
+    "fixtures": "bun run fixtures/generate.ts",
+    "cli": "bun src/cli/index.ts"
+  },
+  "dependencies": {
+    "commander": "15.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/bun": "1.4.5",
+    "fast-check": "5.0.0",
+    "typescript": "7.0.2"
+  }
+}
