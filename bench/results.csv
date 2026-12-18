@@ -1,5 +1,5 @@
 name,medianMs,p95Ms,runs
-io,2.927,4.645,30
-reconstruct,1.119,2.247,30
-attribute,0.829,1.227,30
-criticalPath,0.953,1.402,30
+io,3.323,5.927,30
+reconstruct,1.373,2.397,30
+attribute,0.86,1.357,30
+criticalPath,1.002,1.376,30

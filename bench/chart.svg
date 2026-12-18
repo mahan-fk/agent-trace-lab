@@ -75,18 +75,18 @@
 <text x="496" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold" fill="#59636e" text-anchor="start">bench medians over corpus</text>
 <text x="496" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">io</text>
 <rect x="496" y="88" width="150" height="12" fill="#8250df" rx="1"/>
-<text x="652" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">2.927 ms</text>
-<text x="496" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 4.645 ms, 30 runs</text>
+<text x="652" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">3.323 ms</text>
+<text x="496" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 5.927 ms, 30 runs</text>
 <text x="496" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">reconstruct</text>
-<rect x="496" y="132" width="57.34540485138367" height="12" fill="#8250df" rx="1"/>
-<text x="559.3454048513837" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">1.119 ms</text>
-<text x="496" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 2.247 ms, 30 runs</text>
+<rect x="496" y="132" width="61.977129100210654" height="12" fill="#8250df" rx="1"/>
+<text x="563.9771291002106" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">1.373 ms</text>
+<text x="496" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 2.397 ms, 30 runs</text>
 <text x="496" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">attribute</text>
-<rect x="496" y="176" width="42.4837717799795" height="12" fill="#8250df" rx="1"/>
-<text x="544.4837717799795" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">0.829 ms</text>
-<text x="496" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.227 ms, 30 runs</text>
+<rect x="496" y="176" width="38.82034306349684" height="12" fill="#8250df" rx="1"/>
+<text x="540.8203430634968" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">0.860 ms</text>
+<text x="496" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.357 ms, 30 runs</text>
 <text x="496" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="normal" fill="#1f2328" text-anchor="start">criticalPath</text>
-<rect x="496" y="220" width="48.83840109326956" height="12" fill="#8250df" rx="1"/>
-<text x="550.8384010932696" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">0.953 ms</text>
-<text x="496" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.402 ms, 30 runs</text>
+<rect x="496" y="220" width="45.2302136623533" height="12" fill="#8250df" rx="1"/>
+<text x="547.2302136623533" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="normal" fill="#59636e" text-anchor="start">1.002 ms</text>
+<text x="496" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="normal" fill="#59636e" text-anchor="start">p95 1.376 ms, 30 runs</text>
 </svg>

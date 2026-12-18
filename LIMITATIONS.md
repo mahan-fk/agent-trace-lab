@@ -11,8 +11,9 @@
 
 - **Self time can be negative.** Self time is defined literally as duration minus the
   sum of direct child durations. Overlapping children (parallel calls sharing a parent
-  window) can make that difference negative, and the critical path then avoids such
-  spans. This is intentional and visible rather than hidden by a clamp.
+  window) can make that difference negative; such a span contributes its literal,
+  possibly negative, self time to any path through it rather than being clamped.
+  This is intentional and visible rather than hidden.
 
 - **Only one attribute key is interpreted.** retry.attempt is a structural retry signal
   by definition; every other attribute is ignored. Traces that encode retries in a
