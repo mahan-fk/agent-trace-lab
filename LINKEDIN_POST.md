@@ -4,7 +4,7 @@ Angle: the location of an error is not its origin. Published as-is after one hum
 
 ## Post
 
-A failed agent run gave me 24 spans and 6 error statuses. One span caused the failure. The trace does not tell you which.
+A failed agent run in my test corpus: 24 spans, 6 error statuses. One span caused the failure. The trace does not tell you which.
 
 Every tracing dashboard renders that as a wall of red. The outermost spans (agent.run, model.chat) are almost never the culprit, but they are the first thing everyone looks at.
 
@@ -33,8 +33,8 @@ Try the worked example: bun run cli analyze fixtures/corpus/trace-026.json — s
 
 ## Posting notes (not part of the post)
 
-- Hook rationale: first-person declaration with two checkable numbers (24 spans, 6 errors) inside the mobile fold (~140 chars); the tension line "The trace does not tell you which" creates the curiosity gap. No question opener, no "you"-addressed phrasing, no bait.
-- Character count of the post body: 1663 characters (measured by the campaign verification script after the QA revision), within the 1,200–2,000 target band.
+- Hook rationale: first-person declaration with two checkable numbers (24 spans, 6 errors) inside the mobile fold (~125 chars), anchored honestly to the synthetic test corpus; the tension line "The trace does not tell you which" creates the curiosity gap. No question opener, no "you"-addressed phrasing, no bait.
+- Character count of the post body: 1671 characters (measured by the campaign verification script after the QA revision), within the 1,200–2,000 target band.
 - Hashtags: two narrow ones; both are searchable keywords also present in the copy.
 - Banned-phrase check: no "excited/thrilled", no "game changer", "revolutionary", "cutting-edge", "seamless", "next-generation"; no invented anecdotes; every number is reproducible from the committed corpus.
 - First-comment fallback (if reach is weak or the link moves to a comment): "Repo: [GITHUB_REPOSITORY_URL] — the corpus check is one command: bun run cli corpus prints 100/100 match against ground truth."
