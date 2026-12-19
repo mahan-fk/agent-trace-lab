@@ -37,7 +37,7 @@ Twenty-four spans, six of them error-status — and one `tool.invoke` span cause
 Install from source. Requires [bun](https://bun.sh) 1.3.14 or newer.
 
 ```bash
-git clone [GITHUB_REPOSITORY_URL]
+git clone https://github.com/mahan-fk/agent-trace-lab
 cd agent-trace-lab
 bun install
 bun run fixtures        # regenerate fixtures/corpus (deterministic, byte-identical)

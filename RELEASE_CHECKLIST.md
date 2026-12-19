@@ -6,8 +6,8 @@ Pre-publication checklist. Items marked AUTHOR need a decision only the reposito
 
 - [x] `bun test`: 79 pass / 0 fail (2,984 expect() calls, 8 files)
 - [x] `bun run gate`: all checks green (corpus CLI 100/100; coverage 96.4% lines / 100.0% funcs)
-- [x] Git: 6 commits, tag `v0.1.0`; bench artifacts regenerated and consistent with the README's dated table
-- [x] LICENSE: MIT file added at campaign packaging, `Copyright (c) 2026 Mahan` (matches the other four repositories) — AUTHOR: confirm holder name; package.json already declares MIT
+- [x] Git: 9 commits, tag `v0.1.0`, clean working tree at packaging time; bench artifacts regenerated and consistent with the README's dated table
+- [x] LICENSE: MIT file added at campaign packaging, `Copyright (c) 2026 Mahan` (matches the other five repositories) — holder line confirmed by the author (2026-12-19); package.json already declares MIT
 - [x] SECURITY.md, CHANGELOG.md, DECISIONS.md, LIMITATIONS.md, FAILURES.md, BENCHMARKS.md, docs/architecture.md present
 - [x] README states the synthetic-corpus caveat in three places (verified numbers, limitations, features)
 
@@ -25,10 +25,12 @@ Topics (10):
 opentelemetry  tracing  llm-agents  observability  root-cause-analysis  distributed-tracing  forensics  typescript  bun  developer-tools
 ```
 
-## 3. Placeholders to replace after the repo URL exists
+## 3. Repository-URL check (already applied 2026-12-19)
+
+All `[GITHUB_REPOSITORY_URL]` placeholders in this repository were replaced with `https://github.com/mahan-fk/agent-trace-lab`. Verify before pushing (expect no output):
 
 ```bash
-grep -rn "GITHUB_REPOSITORY_URL" README.md LINKEDIN_POST.md   # replace all with the real URL
+grep -rn "GITHUB_REPOSITORY_URL" README.md LINKEDIN_POST.md RELEASE_CHECKLIST.md   # no matches expected
 ```
 
 ## 4. After first push
@@ -37,11 +39,11 @@ grep -rn "GITHUB_REPOSITORY_URL" README.md LINKEDIN_POST.md   # replace all with
 - [ ] After the first green run, add the CI badge to the README status area:
 
 ```markdown
-[![CI](https://github.com/<owner>/agent-trace-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/<owner>/agent-trace-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/mahan-fk/agent-trace-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/mahan-fk/agent-trace-lab/actions/workflows/ci.yml)
 ```
 
 - [ ] Verify the workflow filename in the Actions URL before pasting.
-- [ ] Optional npm publish (AUTHOR decision; README currently documents module-path imports, no `exports` map).
+- [ ] Optional npm publish (deferred by the author, 2026-12-19; README documents module-path imports, no `exports` map).
 
 ## 5. Release v0.1.0
 
@@ -63,14 +65,14 @@ First tagged release.
 ## 6. Security and hygiene
 
 - [x] SECURITY.md present (trust model: trace files are untrusted input; the tool is offline)
-- [ ] Run `git log -p | grep -iE "api[_-]?key|secret|token" | head` once before pushing (expected: no hits)
+- [ ] Run `git log -p | grep -iE "api[_-]?key|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|github_pat_|sk-[A-Za-z0-9]{20}|PRIVATE KEY|Bearer [A-Za-z0-9._-]{20}" | head` once before pushing (expected: no hits)
 - [x] .gitignore excludes node_modules; no local paths in committed files
 - [x] Actions permissions: read-only contents; no secrets required (verified in ci.yml)
 
 ## 7. Manual verification (fresh clone)
 
 ```bash
-git clone <repo> && cd agent-trace-lab
+git clone https://github.com/mahan-fk/agent-trace-lab && cd agent-trace-lab
 bun install
 bun test                                          # expect: 79 pass, 0 fail
 bun run gate                                      # expect: GATE PASSED, corpus 100/100
@@ -82,4 +84,4 @@ Then open the README on github.com and check: the Mermaid pipeline renders, the 
 
 ## 8. LinkedIn launch
 
-This repository is post #2 in the campaign order (see the campaign PUBLICATION_PLAN). The final post is `LINKEDIN_POST.md` in this repo; replace `[GITHUB_REPOSITORY_URL]`, do one human editorial pass, and keep the two reserved reply facts (the observability platforms' documented scope versus offline programmatic attribution, hedged as "not found in the searches performed (Dec 2026)"; OTel #4823 exception-events and #5577 dropped-spans gaps) for comments.
+This repository is post #2 in the campaign order (see the campaign PUBLICATION_PLAN). The final post is `LINKEDIN_POST.md` in this repo (the repository URL is already in the post body); do one human editorial pass, and keep the two reserved reply facts (the observability platforms' documented scope versus offline programmatic attribution, hedged as "not found in the searches performed (Dec 2026)"; OTel #4823 exception-events and #5577 dropped-spans gaps) for comments.
